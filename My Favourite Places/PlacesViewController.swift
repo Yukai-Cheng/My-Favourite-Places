@@ -1,7 +1,11 @@
 import UIKit
 
+// MARK: - Quanju Bianliang
+
 var places = [[String : String]()]
 var currentPlace = -1
+
+// MARK: - Shuju Baocun Yu Duqu
 
 let placesKey = "places"
 
@@ -17,7 +21,11 @@ func loadPlaces() {
 
 class PlacesViewController: UITableViewController {
 
+    // MARK: - Jiemian Lianjie
+
     @IBOutlet var table: UITableView!
+
+    // MARK: - Shitu Shengming Zhouqi
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -35,6 +43,8 @@ class PlacesViewController: UITableViewController {
         currentPlace = -1
         table.reloadData()
     }
+
+    // MARK: - Biaoge Shujuyuan
 
     override func numberOfSections(in tableView: UITableView) -> Int {
         return 1
@@ -54,10 +64,14 @@ class PlacesViewController: UITableViewController {
         return cell
     }
 
+    // MARK: - Xuanze Didian
+
     override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         currentPlace = indexPath.row
         performSegue(withIdentifier: "toMap", sender: nil)
     }
+
+    // MARK: - Bianji Yu Shanchu
 
     override func tableView(_ tableView: UITableView, canEditRowAt indexPath: IndexPath) -> Bool {
         return true

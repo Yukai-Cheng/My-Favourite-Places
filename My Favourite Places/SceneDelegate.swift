@@ -1,7 +1,12 @@
 import UIKit
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+
+    // MARK: - Chuangkou
+
     var window: UIWindow?
+
+    // MARK: - Changjing Shengming Zhouqi
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         guard let _ = (scene as? UIWindowScene) else { return }

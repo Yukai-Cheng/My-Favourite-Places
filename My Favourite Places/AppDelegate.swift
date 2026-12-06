@@ -3,9 +3,14 @@ import CoreData
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
+
+    // MARK: - Yingyong Shengming Zhouqi
+
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         return true
     }
+
+    // MARK: - Changjing Huihua
 
     func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions) -> UISceneConfiguration {
         return UISceneConfiguration(name: "Default Configuration", sessionRole: connectingSceneSession.role)
@@ -13,6 +18,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(_ application: UIApplication, didDiscardSceneSessions sceneSessions: Set<UISceneSession>) {
     }
+
+    // MARK: - Core Data Chijiuhua Rongqi
 
     lazy var persistentContainer: NSPersistentContainer = {
         let container = NSPersistentContainer(name: "My_Favourite_Places")
@@ -23,6 +30,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         })
         return container
     }()
+
+    // MARK: - Core Data Baocun
 
     func saveContext () {
         let context = persistentContainer.viewContext

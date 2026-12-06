@@ -3,10 +3,16 @@ import MapKit
 
 class MapVC: UIViewController, MKMapViewDelegate {
 
+    // MARK: - Jiemian Lianjie
+
     @IBOutlet weak var map: MKMapView!
+
+    // MARK: - Moren Weizhi
 
     let defaultLatitude = 53.406566
     let defaultLongitude = -2.966531
+
+    // MARK: - Shitu Shengming Zhouqi
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -35,6 +41,8 @@ class MapVC: UIViewController, MKMapViewDelegate {
         annotation.title = name
         self.map.addAnnotation(annotation)
     }
+
+    // MARK: - Changan Tianjia Didian
 
     @IBAction func longPress(_ sender: UILongPressGestureRecognizer) {
         if sender.state == .began {
